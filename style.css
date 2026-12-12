@@ -1253,3 +1253,95 @@ footer {
         white-space: nowrap;
     }
 }
+
+/* ===== Academic Results Table: spacing and responsive alignment fix ===== */
+.academic-results .results-table-wrapper {
+    width: min(100%, 850px);
+    margin: 35px auto 0;
+    overflow-x: auto;
+    border: 1px solid rgba(168, 85, 247, 0.28);
+    border-radius: 15px;
+    background: var(--card, #17172a);
+    box-shadow: 0 10px 30px rgba(6, 182, 212, 0.08);
+    -webkit-overflow-scrolling: touch;
+}
+
+.academic-results .results-table {
+    width: 100%;
+    min-width: 590px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.academic-results .results-table th,
+.academic-results .results-table td {
+    padding: 16px 20px;
+    line-height: 1.5;
+    vertical-align: middle;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+.academic-results .results-table th:nth-child(1),
+.academic-results .results-table td:nth-child(1) {
+    width: 42%;
+}
+
+.academic-results .results-table th:nth-child(2),
+.academic-results .results-table td:nth-child(2) {
+    width: 36%;
+}
+
+.academic-results .results-table th:nth-child(3),
+.academic-results .results-table td:nth-child(3) {
+    width: 22%;
+    text-align: center;
+}
+
+.academic-results .results-table th {
+    color: var(--secondary, #06d6d6);
+    font-size: 14px;
+    font-weight: 700;
+    background: rgba(168, 85, 247, 0.12);
+}
+
+.academic-results .results-table td {
+    color: var(--text, #f5f5f5);
+    font-size: 14px;
+}
+
+.academic-results .results-table tbody tr:hover {
+    background: rgba(168, 85, 247, 0.07);
+}
+
+.academic-results .results-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.academic-results .results-table .cgpa-row {
+    background: rgba(6, 182, 212, 0.10);
+}
+
+.academic-results .results-table .cgpa-row td {
+    color: #d6c5ff;
+    font-weight: 700;
+}
+
+.academic-results .results-table .cgpa-row td:last-child {
+    color: var(--secondary, #06d6d6);
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    .academic-results .results-table-wrapper {
+        width: 100%;
+    }
+
+    .academic-results .results-table th,
+    .academic-results .results-table td {
+        padding: 13px 15px;
+        font-size: 13px;
+    }
+}
